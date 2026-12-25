@@ -17,7 +17,7 @@ import { VictoryScene } from './scenes/VictoryScene.js';
  * - Zero legacy JavaScript dependencies
  */
 const gameConfig = {
-    type: Phaser.WEBGL,
+    type: Phaser.AUTO,
     width: 1024,
     height: 600,
     parent: 'game-container', // Optional: container element
